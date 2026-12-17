@@ -1,7 +1,7 @@
 # huntra-lighter
 
 Read Lighter market data on Robinhood Chain: hourly candles, hourly funding and the list of markets.
-The data hash is the same as in the [Huntra backtest studio](https://dapp.huntra.app). The same `to` gives the same hash, so anyone can check that a report used the same data.
+The data hash is the same as in the [Huntra backtest app](https://dapp.huntra.app). The same `to` gives the same hash, so anyone can check that a report used the same data.
 
 No API key is necessary. No dependencies.
 
@@ -64,7 +64,7 @@ Exit codes: 0 done, 1 error, 2 usage error.
 | `market(symbol, options)` | One active market. Throws for an unknown symbol. |
 | `load(market, to, options)` | Hourly bars from 2026-06-26 to `to`, with funding and the data hash. |
 | `resample(bars, hours)` | Joins hourly bars into bars of `hours` hours. Funding adds up. |
-| `dataHash(bars)` | SHA-256 of the JSON of `[t, o, h, l, c, f]` rows, as in the studio. |
+| `dataHash(bars)` | SHA-256 of the JSON of `[t, o, h, l, c, f]` rows, as in the app. |
 | `diskCache(dir)` | Keeps finished pages as JSON files. Default folder: `~/.cache/huntra-lighter`. |
 | `toCsv(bars)` | Bars as CSV. |
 | `lastHour()`, `START`, `LIGHTER` | The last full hour, the first day of data, the API base URL. |
